@@ -8,11 +8,16 @@ Code for:
 The scripts reproduce every number and figure in the paper from the assembled fragment-end
 tables. `extraction/` documents and reruns the upstream steps from aligned BAMs.
 
+## Overview
+
+![Study workflow (Figure 6 of the manuscript)](docs/workflow.png)
+
 ## Contents
 
     run_all.sh     reruns every analysis, then the figures
     scripts/       the analysis (see below); make_figures.py draws every figure into figures/
     extraction/    cluster steps from aligned BAMs to the fragment-level tables in data/
+    docs/          workflow figure shown above
 
 ## Data
 
