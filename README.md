@@ -5,9 +5,6 @@ Code for:
 > A treatment-associated cell-free DNA end-motif signature in cerebrospinal fluid from children
 > with medulloblastoma. (Manuscript submitted.)
 
-The scripts reproduce every number and figure in the paper from the assembled fragment-end
-tables. `extraction/` documents and reruns the upstream steps from aligned BAMs.
-
 ## Overview
 
 ![Study workflow (Figure 6 of the manuscript)](docs/workflow.png)
@@ -22,9 +19,7 @@ tables. `extraction/` documents and reruns the upstream steps from aligned BAMs.
 ## Data
 
 The sequencing data are at the European Genome-phenome Archive under controlled access
-(EGAS00001005592). The data access agreement limits any material derived from them to
-authorized users, so this repository holds code only: no per-sample, clinical or summary tables.
-Researchers granted access can rebuild `data/` from the archived BAMs with `extraction/` and
+(EGAS00001005592). Users can rebuild `data/` from the archived BAMs with `extraction/` and
 then run `run_all.sh`.
 
 ## Requirements
